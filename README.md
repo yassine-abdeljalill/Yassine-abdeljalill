@@ -1,15 +1,12 @@
 ### Hi, I'm Yassine 👋
 
-Backend-leaning developer building full-stack web applications with PHP, Python, 
-and MySQL. Currently studying IT Development at ECOSIAM, and deepening my skills 
-in Flask, Django, and relational database design.
+Backend-leaning developer building full-stack web applications with PHP, Python, and MySQL. Currently studying IT Development at ECOSIAM and Cybersecurity at ISMAGI, with an interest in secure software development and the intersection of development and security.
 
-I like building projects that mirror real systems — role-based platforms, 
-reservation logic, client-server architecture — rather than tutorial clones.
+I enjoy building projects that reflect real-world systems — from role-based platforms and reservation systems to client-server architectures — rather than simple tutorial clones.
 
-**🔭 Currently learning:** Django REST Framework, deeper SQL optimization
-**💬 Ask me about:** PHP/MySQL backends, client-server apps in Python
-**📫 Reach me:** yassine.abdeljalil4@gmail.com | [LinkedIn](https://www.linkedin.com/in/yassine-abdeljalill/)
+🔭 Currently learning: DevSecOps, penetration testing, secure programming, secure operating systems, cryptography, and Agile methodologies
+💬 Ask me about: PHP/MySQL backends, Python applications, client-server architecture, and web development
+📫 Reach me: yassine.abdeljalil4@gmail.com | LinkedIn
 
 ---
 
