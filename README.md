@@ -82,22 +82,13 @@
 
 <h2 align="center">How I think about code</h2>
 
-```php
-<?php
-declare(strict_types=1);
+```python
+role = "Backend developer"
+studying = "Cybersecurity @ ISMAGI Engineering School"
+stack = ["PHP", "Python", "MySQL", "Flask", "Git"]
+learning = ["DevSecOps", "Pentesting", "Cryptography", "Secure OS"]
 
-final class Yassine
-{
-    public string $role     = 'Backend developer';
-    public string $studying = 'Cybersecurity @ ISMAGI Engineering School';
-    public array  $stack    = ['PHP', 'Python', 'MySQL', 'Flask', 'Git'];
-    public array  $learning = ['DevSecOps', 'Pentesting', 'Cryptography', 'Secure OS'];
-
-    public function principle(): string
-    {
-        return 'Never trust user input. Prepared statements, hashed passwords, least privilege.';
-    }
-}
+print("Never trust user input.")
 ```
 
 <br/>
@@ -108,7 +99,7 @@ final class Yassine
   <b>Licence in Cybersecurity</b>, ISMAGI Engineering School <i>(in progress)</i><br/>
   <sub>Applied Cryptography, Secure Programming, DevSecOps, OS Security, Penetration Testing, Network &amp; Mobile Security, Agile Methods</sub>
   <br/><br/>
-  <b>[Diploma name], IT Development</b>, ECOSIAM <i>(completed)</i>
+  <b>[Specialised Technicien], IT Development</b>, ECOSIAM <i>(completed)</i>
 </p>
 
 <br/>
