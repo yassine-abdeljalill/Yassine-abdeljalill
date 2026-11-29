@@ -38,48 +38,42 @@
 <table align="center">
   <tr>
     <td width="33%" valign="top">
-      <code>~/projects/foodexpress</code>
-      <h4>FoodExpress</h4>
-      Full-stack food delivery platform. Four roles (client, restaurant, driver, admin), session authentication and an 8-table relational schema.<br/><br/>
-      <code>PHP</code> <code>MySQL</code><br/><br/>
-      <a href="https://github.com/yassine-abdeljalill/foodExpress-Delivery-Website">Read the code</a>
+      <sub><code>~/projects/foodexpress</code></sub>
+      <h3><a href="https://github.com/yassine-abdeljalill/foodExpress-Delivery-Website">FoodExpress</a></h3>
+      <code>PHP</code> <code>MySQL</code>
+      <p><sub>Food delivery platform with four roles (client, restaurant, driver, admin), session authentication and an 8-table relational schema.</sub></p>
     </td>
     <td width="33%" valign="top">
-      <code>~/projects/rent</code>
-      <h4>Car Rental Platform</h4>
-      Reservation system with 23 endpoints, dynamic filtering, pagination and date-based booking logic.<br/><br/>
-      <code>PHP</code> <code>MySQL</code><br/><br/>
-      <a href="https://github.com/yassine-abdeljalill/Rent">Read the code</a>
+      <sub><code>~/projects/rent</code></sub>
+      <h3><a href="https://github.com/yassine-abdeljalill/Rent">Car Rental Platform</a></h3>
+      <code>PHP</code> <code>MySQL</code>
+      <p><sub>Reservation system with 23 endpoints, dynamic filtering, pagination and date-based booking logic.</sub></p>
     </td>
     <td width="33%" valign="top">
-      <code>~/projects/voting-app</code>
-      <h4>Electronic Voting System</h4>
-      Real-time polling. Multithreaded client-server app with a custom TCP protocol and live event broadcasting.<br/><br/>
-      <code>Python</code> <code>Sockets</code><br/><br/>
-      <a href="https://github.com/yassine-abdeljalill/voting-app">Read the code</a>
+      <sub><code>~/projects/voting-app</code></sub>
+      <h3><a href="https://github.com/yassine-abdeljalill/voting-app">Electronic Voting System</a></h3>
+      <code>Python</code> <code>Sockets</code>
+      <p><sub>Real-time polling over a custom TCP protocol. Multithreaded client-server app with live event broadcasting.</sub></p>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <code>~/security/file-integrity-monitor</code>
-      <h4>File Integrity Monitor</h4>
-      [One sentence: what it detects and how.]<br/><br/>
-      <code>[Stack]</code><br/><br/>
-      <a href="https://github.com/yassine-abdeljalill/file-integrity-monitor">Read the code</a>
+      <sub><code>~/security/file-integrity-monitor</code></sub>
+      <h3><a href="https://github.com/yassine-abdeljalill/file-integrity-monitor">File Integrity Monitor</a></h3>
+      <code>[Stack]</code>
+      <p><sub>[One sentence: what it detects and how.]</sub></p>
     </td>
     <td width="33%" valign="top">
-      <code>~/security/passvault</code>
-      <h4>PassVault</h4>
-      [One sentence: what it stores and how it protects it.]<br/><br/>
-      <code>[Stack]</code><br/><br/>
-      <a href="https://github.com/yassine-abdeljalill/PassVault">Read the code</a>
+      <sub><code>~/security/passvault</code></sub>
+      <h3><a href="https://github.com/yassine-abdeljalill/PassVault">PassVault</a></h3>
+      <code>[Stack]</code>
+      <p><sub>[One sentence: what it stores and how it protects it.]</sub></p>
     </td>
     <td width="33%" valign="top">
-      <code>~/projects/eduflow-check</code>
-      <h4>EduFlow-Check</h4>
-      Attendance tracking for training centers, automated with a Flask backend and SQLite.<br/><br/>
-      <code>Flask</code> <code>SQLite</code><br/><br/>
-      <a href="https://github.com/yassine-abdeljalill/attendance-system">Read the code</a>
+      <sub><code>~/projects/eduflow-check</code></sub>
+      <h3><a href="https://github.com/yassine-abdeljalill/attendance-system">EduFlow-Check</a></h3>
+      <code>Flask</code> <code>SQLite</code>
+      <p><sub>Attendance tracking for training centers, automated with a Flask backend and SQLite.</sub></p>
     </td>
   </tr>
 </table>
